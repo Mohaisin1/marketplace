@@ -1,0 +1,23 @@
+{
+  "name": "marketplace",
+  "version": "1.0.0",
+  "description": "MY End of Year Project for Internet tools",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mohaisin1"
+  },
+  "license": "ISC",
+  "author": "Mohaisin Shahadu",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass assets/scss/style.scss assets/css/style.css --watch"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "bootstrap-icons": "^1.13.1"
+  },
+  "devDependencies": {
+    "sass": "^1.99.0"
+  }
+}
